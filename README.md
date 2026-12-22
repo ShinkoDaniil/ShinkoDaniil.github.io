@@ -1,0 +1,1 @@
+# ShinkoDaniil.github.io
